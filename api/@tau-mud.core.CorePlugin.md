@@ -1,12 +1,14 @@
 # Class: CorePlugin
 
+[@tau-mud/core](../wiki/@tau-mud.core).CorePlugin
+
 This class is used to define a Plugin for the Tau MUD Engine. Plugins are the primary way to extend the engine
 with new functionality. Plugins are loaded when the game starts and their `created`, `started` and `stopped` methods
 are called at by the broker using at the related points within the [Moleculer broker's lifecycle](https://moleculer.services/docs/0.14/broker.html#Broker-lifecycle).
 
 ## Hierarchy
 
-- [`Plugin`](../wiki/Plugin)
+- [`Plugin`](../wiki/@tau-mud.core.Plugin)
 
   ↳ **`CorePlugin`**
 
@@ -14,20 +16,20 @@ are called at by the broker using at the related points within the [Moleculer br
 
 ### Constructors
 
-- [constructor](../wiki/CorePlugin#constructor)
+- [constructor](../wiki/@tau-mud.core.CorePlugin#constructor)
 
 ### Properties
 
-- [broker](../wiki/CorePlugin#broker)
-- [created](../wiki/CorePlugin#created)
-- [name](../wiki/CorePlugin#name)
-- [services](../wiki/CorePlugin#services)
-- [started](../wiki/CorePlugin#started)
-- [stopped](../wiki/CorePlugin#stopped)
+- [broker](../wiki/@tau-mud.core.CorePlugin#broker)
+- [created](../wiki/@tau-mud.core.CorePlugin#created)
+- [name](../wiki/@tau-mud.core.CorePlugin#name)
+- [services](../wiki/@tau-mud.core.CorePlugin#services)
+- [started](../wiki/@tau-mud.core.CorePlugin#started)
+- [stopped](../wiki/@tau-mud.core.CorePlugin#stopped)
 
 ### Methods
 
-- [getSetting](../wiki/CorePlugin#getsetting)
+- [getSetting](../wiki/@tau-mud.core.CorePlugin#getsetting)
 
 ## Constructors
 
@@ -43,11 +45,11 @@ are called at by the broker using at the related points within the [Moleculer br
 
 #### Inherited from
 
-[Plugin](../wiki/Plugin).[constructor](../wiki/Plugin#constructor)
+[Plugin](../wiki/@tau-mud.core.Plugin).[constructor](../wiki/@tau-mud.core.Plugin#constructor)
 
 #### Defined in
 
-[Plugin.ts:17](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L17)
+[packages/core/src/Plugin.ts:17](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L17)
 
 ## Properties
 
@@ -59,11 +61,11 @@ The Moleculer Service Broker.
 
 #### Inherited from
 
-[Plugin](../wiki/Plugin).[broker](../wiki/Plugin#broker)
+[Plugin](../wiki/@tau-mud.core.Plugin).[broker](../wiki/@tau-mud.core.Plugin#broker)
 
 #### Defined in
 
-[Plugin.ts:15](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L15)
+[packages/core/src/Plugin.ts:15](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L15)
 
 ___
 
@@ -83,11 +85,11 @@ The created callback is called when the broker is created. It is called before t
 
 #### Inherited from
 
-[Plugin](../wiki/Plugin).[created](../wiki/Plugin#created)
+[Plugin](../wiki/@tau-mud.core.Plugin).[created](../wiki/@tau-mud.core.Plugin#created)
 
 #### Defined in
 
-[Plugin.ts:44](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L44)
+[packages/core/src/Plugin.ts:44](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L44)
 
 ___
 
@@ -97,11 +99,11 @@ ___
 
 #### Overrides
 
-[Plugin](../wiki/Plugin).[name](../wiki/Plugin#name)
+[Plugin](../wiki/@tau-mud.core.Plugin).[name](../wiki/@tau-mud.core.Plugin#name)
 
 #### Defined in
 
-[CorePlugin.ts:5](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/CorePlugin.ts#L5)
+[packages/core/src/CorePlugin.ts:5](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/CorePlugin.ts#L5)
 
 ___
 
@@ -131,16 +133,16 @@ export class MyPlugin extends Plugin {
 
 | Name | Type |
 | :------ | :------ |
-| `all` | { `Redis`: [`TTauServiceConstructor`](../wiki/types#ttauserviceconstructor)  } |
-| `all.Redis` | [`TTauServiceConstructor`](../wiki/types#ttauserviceconstructor) |
+| `all` | { `Redis`: [`TTauServiceConstructor`](../wiki/@tau-mud.core.types#ttauserviceconstructor)<[`ITauServiceSchema`](../wiki/@tau-mud.core.types.ITauServiceSchema), [`IMudSettings`](../wiki/@tau-mud.core.types.IMudSettings)\>  } |
+| `all.Redis` | [`TTauServiceConstructor`](../wiki/@tau-mud.core.types#ttauserviceconstructor)<[`ITauServiceSchema`](../wiki/@tau-mud.core.types.ITauServiceSchema), [`IMudSettings`](../wiki/@tau-mud.core.types.IMudSettings)\> |
 
 #### Overrides
 
-[Plugin](../wiki/Plugin).[services](../wiki/Plugin#services)
+[Plugin](../wiki/@tau-mud.core.Plugin).[services](../wiki/@tau-mud.core.Plugin#services)
 
 #### Defined in
 
-[CorePlugin.ts:6](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/CorePlugin.ts#L6)
+[packages/core/src/CorePlugin.ts:6](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/CorePlugin.ts#L6)
 
 ___
 
@@ -160,11 +162,11 @@ The started callback is called when the broker is started. It is called after th
 
 #### Inherited from
 
-[Plugin](../wiki/Plugin).[started](../wiki/Plugin#started)
+[Plugin](../wiki/@tau-mud.core.Plugin).[started](../wiki/@tau-mud.core.Plugin#started)
 
 #### Defined in
 
-[Plugin.ts:49](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L49)
+[packages/core/src/Plugin.ts:49](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L49)
 
 ___
 
@@ -184,11 +186,11 @@ The stopped callback is called when the broker is stopped. It is called after th
 
 #### Inherited from
 
-[Plugin](../wiki/Plugin).[stopped](../wiki/Plugin#stopped)
+[Plugin](../wiki/@tau-mud.core.Plugin).[stopped](../wiki/@tau-mud.core.Plugin#stopped)
 
 #### Defined in
 
-[Plugin.ts:54](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L54)
+[packages/core/src/Plugin.ts:54](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L54)
 
 ## Methods
 
@@ -211,8 +213,8 @@ getSetting is a helper function to get a setting from the MUD's settings.
 
 #### Inherited from
 
-[Plugin](../wiki/Plugin).[getSetting](../wiki/Plugin#getsetting)
+[Plugin](../wiki/@tau-mud.core.Plugin).[getSetting](../wiki/@tau-mud.core.Plugin#getsetting)
 
 #### Defined in
 
-[Plugin.ts:62](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L62)
+[packages/core/src/Plugin.ts:62](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L62)

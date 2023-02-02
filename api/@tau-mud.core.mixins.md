@@ -1,10 +1,12 @@
 # Namespace: mixins
 
+[@tau-mud/core](../wiki/@tau-mud.core).mixins
+
 ## Table of contents
 
 ### Variables
 
-- [Service](../wiki/mixins#service)
+- [Service](../wiki/@tau-mud.core.mixins#service)
 
 ## Variables
 
@@ -22,4 +24,4 @@ The ServiceMixin is a Moleculer mixin that provides a few utility functions for 
 
 #### Defined in
 
-[mixins/Service.ts:14](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/mixins/Service.ts#L14)
+[packages/core/src/mixins/Service.ts:14](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/mixins/Service.ts#L14)

@@ -1,16 +1,18 @@
 # Namespace: config
 
+[@tau-mud/core](../wiki/@tau-mud.core).config
+
 ## Table of contents
 
 ### Functions
 
-- [Configure](../wiki/config#configure)
+- [Configure](../wiki/@tau-mud.core.config#configure)
 
 ## Functions
 
 ### Configure
 
-▸ **Configure**(`config`, `baseConfig?`): `ITauConfig`
+▸ **Configure**(`config`, `baseConfig?`): [`ITauConfig`](../wiki/@tau-mud.core.types.ITauConfig)
 
 Configure a Tau MUD Engine process. If `baseConfig` is provided, it is merged with the config using
 [defaultsDeep](https://lodash.com/docs/#defaultsDeep). The `created`, `started, and `stopped` functions of the
@@ -28,13 +30,13 @@ The Tau MUD engine supports the following environment variables:
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `config` | `Partial`<`ITauConfig`\> | The configuration to use. See [BrokerOptions](https://moleculer.services/docs/0.14/broker.html#BrokerOptions) for more information. |
-| `baseConfig` | `Partial`<`ITauConfig`\> | The base configuration to use. See [BrokerOptions](https://moleculer.services/docs/0.14/broker.html#BrokerOptions) for more information. |
+| `config` | `Partial`<[`ITauConfig`](../wiki/@tau-mud.core.types.ITauConfig)\> | The configuration to use. See [BrokerOptions](https://moleculer.services/docs/0.14/broker.html#BrokerOptions) for more information. |
+| `baseConfig` | `Partial`<[`ITauConfig`](../wiki/@tau-mud.core.types.ITauConfig)\> | The base configuration to use. See [BrokerOptions](https://moleculer.services/docs/0.14/broker.html#BrokerOptions) for more information. |
 
 #### Returns
 
-`ITauConfig`
+[`ITauConfig`](../wiki/@tau-mud.core.types.ITauConfig)
 
 #### Defined in
 
-[config/Configure.ts:33](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/config/Configure.ts#L33)
+[packages/core/src/config/Configure.ts:33](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/config/Configure.ts#L33)

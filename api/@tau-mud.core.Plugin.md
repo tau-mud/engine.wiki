@@ -1,5 +1,7 @@
 # Class: Plugin
 
+[@tau-mud/core](../wiki/@tau-mud.core).Plugin
+
 This class is used to define a Plugin for the Tau MUD Engine. Plugins are the primary way to extend the engine
 with new functionality. Plugins are loaded when the game starts and their `created`, `started` and `stopped` methods
 are called at by the broker using at the related points within the [Moleculer broker's lifecycle](https://moleculer.services/docs/0.14/broker.html#Broker-lifecycle).
@@ -8,26 +10,26 @@ are called at by the broker using at the related points within the [Moleculer br
 
 - **`Plugin`**
 
-  ↳ [`CorePlugin`](../wiki/CorePlugin)
+  ↳ [`CorePlugin`](../wiki/@tau-mud.core.CorePlugin)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/Plugin#constructor)
+- [constructor](../wiki/@tau-mud.core.Plugin#constructor)
 
 ### Properties
 
-- [broker](../wiki/Plugin#broker)
-- [created](../wiki/Plugin#created)
-- [name](../wiki/Plugin#name)
-- [services](../wiki/Plugin#services)
-- [started](../wiki/Plugin#started)
-- [stopped](../wiki/Plugin#stopped)
+- [broker](../wiki/@tau-mud.core.Plugin#broker)
+- [created](../wiki/@tau-mud.core.Plugin#created)
+- [name](../wiki/@tau-mud.core.Plugin#name)
+- [services](../wiki/@tau-mud.core.Plugin#services)
+- [started](../wiki/@tau-mud.core.Plugin#started)
+- [stopped](../wiki/@tau-mud.core.Plugin#stopped)
 
 ### Methods
 
-- [getSetting](../wiki/Plugin#getsetting)
+- [getSetting](../wiki/@tau-mud.core.Plugin#getsetting)
 
 ## Constructors
 
@@ -43,7 +45,7 @@ are called at by the broker using at the related points within the [Moleculer br
 
 #### Defined in
 
-[Plugin.ts:17](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L17)
+[packages/core/src/Plugin.ts:17](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L17)
 
 ## Properties
 
@@ -55,7 +57,7 @@ The Moleculer Service Broker.
 
 #### Defined in
 
-[Plugin.ts:15](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L15)
+[packages/core/src/Plugin.ts:15](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L15)
 
 ___
 
@@ -75,7 +77,7 @@ The created callback is called when the broker is created. It is called before t
 
 #### Defined in
 
-[Plugin.ts:44](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L44)
+[packages/core/src/Plugin.ts:44](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L44)
 
 ___
 
@@ -85,13 +87,13 @@ ___
 
 #### Defined in
 
-[Plugin.ts:11](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L11)
+[packages/core/src/Plugin.ts:11](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L11)
 
 ___
 
 ### services
 
-• `Readonly` **services**: `TTauPluginProcessServiceList` = `{}`
+• `Readonly` **services**: [`TTauPluginProcessServiceList`](../wiki/@tau-mud.core.types#ttaupluginprocessservicelist) = `{}`
 
 The list of services to load when the plugin is loaded. This is a key value pair list where the key is the name of
 the process the service should be loaded on, and the value is an array of services to load. The key `all` is used
@@ -113,7 +115,7 @@ export class MyPlugin extends Plugin {
 
 #### Defined in
 
-[Plugin.ts:39](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L39)
+[packages/core/src/Plugin.ts:39](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L39)
 
 ___
 
@@ -133,7 +135,7 @@ The started callback is called when the broker is started. It is called after th
 
 #### Defined in
 
-[Plugin.ts:49](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L49)
+[packages/core/src/Plugin.ts:49](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L49)
 
 ___
 
@@ -153,7 +155,7 @@ The stopped callback is called when the broker is stopped. It is called after th
 
 #### Defined in
 
-[Plugin.ts:54](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L54)
+[packages/core/src/Plugin.ts:54](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L54)
 
 ## Methods
 
@@ -176,4 +178,4 @@ getSetting is a helper function to get a setting from the MUD's settings.
 
 #### Defined in
 
-[Plugin.ts:62](https://github.com/tau-mud/engine/blob/89c38d4/packages/core/src/Plugin.ts#L62)
+[packages/core/src/Plugin.ts:62](https://github.com/tau-mud/engine/blob/965ef34/packages/core/src/Plugin.ts#L62)
