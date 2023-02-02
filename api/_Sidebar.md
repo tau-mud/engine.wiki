@@ -13,6 +13,7 @@
 - [config](../wiki/@tau-mud.core.config)
 - [mixins](../wiki/@tau-mud.core.mixins)
 - [types](../wiki/@tau-mud.core.types)
+- [mixins](../wiki/@tau-mud.core.mixins)
 - [portals](../wiki/@tau-mud.portal.portals)
 - [controllers](../wiki/@tau-mud.world.controllers)
 - [mixins](../wiki/@tau-mud.core.mixins)
